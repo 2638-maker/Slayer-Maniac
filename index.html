@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yexurio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/shorthandcss@1.1.1/dist/shorthand.min.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Muli:200,300,400,500,600,700,800,900&display=swap" />
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css" />
+    <link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" />
+</head>
+
+<body class="bg-black muli">
+    <nav class="w-100pc flex flex-column md-flex-row md-px-10 py-5 hover-bg-black">
+        <div class="flex justify-between">
+            <a href="#" class="flex items-center p-2 mr-4 no-underline">
+                <img class="max-h-l2 w-auto" src="assets/images/logo.png" />
+            </a>
+            <a data-toggle="toggle-nav" data-target="#nav-items" href="#"
+                class="flex items-center ml-auto md-hidden indigo-lighter opacity-50 hover-opacity-100 ease-300 p-1 m-3">
+                <i data-feather="menu"></i>
+            </a>
+        </div>
+        <div id="nav-items" class="hidden flex sm-w-100pc flex-column md-flex md-flex-row md-justify-end items-center">
+            <a href="#home" class="fs-s1 mx-3 py-3 indigo no-underline hover-underline">Casa</a>
+            <a href="#features" class="fs-s1 mx-3 py-3 indigo no-underline hover-underline">Caracteristicas</a>
+            <a href="#pricing" class="fs-s1 mx-3 py-3 indigo no-underline hover-underline">Precio</a>
+            <a href="#blog" class="fs-s1 mx-3 py-3 indigo no-underline hover-underline">Blog</a>
+            <a href="#" class="button bg-white black fw-600 no-underline mx-5">Registro</a>
+        </div>
+    </nav>
+
+    <!-- hero section -->
+    <section id="home" class="min-h-100vh flex justify-start items-center">
+        <div class="mx-5 md-mx-l5">
+            <div class="inline-block br-round bg-indigo-30 indigo-lightest p-2 fs-s2 mb-5">
+                <div class="inline-block bg-indigo indigo-lightest br-round px-3 py-1 mr-3 fs-s3">Unete el meet Up</div>
+                Llegamos a Noruega. Más información…
+            </div>
+            <div>
+                <h1 class="white fs-l3 lh-2 md-fs-xl1 md-lh-1 fw-900 ">Hell <br />Awaist</h1>
+
+                <div class="br-8 mt-10 inline-flex">
+                    <input type="text"
+                        class="input-lg half bw-0 fw-200 bg-indigo-lightest-10 white ph-indigo-lightest focus-white opacity-80 fs-s3 py-5 min-w-25vw br-r-0"
+                        placeholder="Gmail">
+                    <button
+                        class="button-lg bg-indigo-lightest-20 indigo-lightest focus-white fw-300 fs-s3 mr-0 br-l-0"></Canvas>Ingresar
+                        </button>
+                </div>
+                <div class="white opacity-20 fs-s3 mt-3">No se requiere tarjeta de crédito</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- features -->
+    <section id="features" class="p-10 md-p-l5">
+        <div class="flex flex-column md-flex-row mx-auto">
+            <div class="w-100pc md-w-40pc">
+                <div class="br-8 p-5 m-5">
+                    <div class="flex justify-center items-center bg-indigo-lightest-10 white w-l5 h-l5 br-round mb-5"><i
+                            data-feather="inbox" class="w-l5"></i></div>
+                    <h4 class="white fw-600 fs-m3 mb-5">acerca de</h4>
+                    <div class="indigo-lightest fw-600 fs-m1 lh-3 opacity-50"></div>
+                        venta de articulos y ropa alternativa</div>
+                    <a href="#"
+                        class="mt-5 button bg-indigo-lightest-10 fs-s3 white no-underline hover-opacity-100 hover-scale-up-1 ease-300">leer</a>
+                </div>
+            </div>
+            <div class="w-100pc md-w-40pc">
+                <div class="br-8 p-5 m-5">
+                    <div class="flex justify-center items-center bg-indigo-lightest-10 white w-l5 h-l5 br-round mb-5"><i
+                            data-feather="cpu" class="w-l5"></i></div>
+                    <h4 class="white fw-600 fs-m3 mb-5">venta de </h4>
+                    <div class="indigo-lightest fw-600 fs-m1 opacity-50">
+                        parches, camisas, chamarras, accesorios y entre mas cosas</div>
+                    <a href="#"
+                        class="mt-5 button bg-indigo-lightest-10 fs-s3 white no-underline hover-opacity-100 hover-scale-up-1 ease-300">leer</a>
+                </div>
+            </div>
+            <div class="w-100pc md-w-40pc">
+                <div class="br-8 p-5 m-5">
+                    <div class="flex justify-center items-center bg-indigo-lightest-10 white w-l5 h-l5 br-round mb-5"><i
+                            data-feather="database" class="w-l5"></i></div>
+                    <h4 class="white fw-600 fs-m3 mb-5">envios</h4>
+                    <div class="indigo-lightest fw-600 fs-m1 opacity-50">
+                        envios, de botas de cuero y entre mas cosas</div>
+                    <a href="#"
+                        class="mt-5 button bg-indigo-lightest-10 fs-s3 white no-underline hover-opacity-100 hover-scale-up-1 ease-300">leer</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- slider -->
+    <section class="relative bg-indigo-lightest-10">
+        <div id="slider-1">
+            <div class="p-10 md-p-l10 flex justify-center items-center flex-column text-center">
+                <h2 class="white fs-l3 fw-900">¡Pide algo ahora!</h2>
+                <p class="indigo-lightest fw-600 fs-m1 opacity-30 my-5">En tu primera compra, te llevaras alguna regalia
+                    , sin cobros extras </p>
+                <a href="#" class="button-md bg-indigo white fs-s3 br-4 black fw-600 no-underline m-5">COMPRAR AHORA</a>
+            </div>
+            <div class="p-10 md-p-l10 flex justify-center items-center flex-column text-center">
+                <h2 class="white fs-l3 fw-900">Estilos Alternativos</h2>
+                <p class="indigo-lightest fw-600 fs-m1 opacity-30 my-5">Gotico, Punk, Rock and Roll
+                    Heavy Metal ¡entre mas! </p>
+                <a href="#" class="button-md bg-indigo white fs-s3 br-4 black fw-600 no-underline m-5">¡Compra Ahora!</a>
+            </div>
+            <div class="p-10 md-p-l10 flex justify-center items-center flex-column text-center">
+                <h2 class="white fs-l3 fw-900">Accesorios y ropa </h2>
+                <p class="indigo-lightest fw-600 fs-m1 opacity-30 my-5">Gotica,Punk, Metalera, Rock and Roll
+                    entre mas estilos </p>
+                <a href="#" class="button-md bg-indigo white fs-s3 br-4 black fw-600 no-underline m-5">¡Compra Ahora!</a>
+            </div>
+        </div>
+        <ul class="absolute list-none w-100pc flex justify-between top-50pc">
+            <li><button
+                    class="prev ml-10 br-round border-indigo-lightest indigo-lightest  bg-transparent flex justify-center items-center p-2 focus-indigo-lighter outline-none"><i
+                        data-feather="chevron-left"></i></button></li>
+            <li><button
+                    class="next mr-10 br-round border-indigo-lightest indigo-lightest  bg-transparent flex justify-center items-center p-2  focus-indigo-lighter outline-none"><i
+                        data-feather="chevron-right"></i></button></li>
+        </ul>
+    </section>
+
+    <!-- big text -->
+    <section class="p-10 md-py-10">
+        <div class="w-100pc md-w-70pc mx-auto py-10">
+            <h2 class="white fs-l2 md-fs-xl1 fw-900 lh-2">
+                Estilos Alternativos <span class="border-b bc-indigo bw-4"> Gotico, Punk, Rock and Roll, Heavy Metal</span> ¡entre mas!
+                </h2>
+        </div>
+    </section>
+
+    <!-- product options -->
+    <section class="py-l10">
+        <div class="flex flex-column md-flex-row md-w-80pc mx-auto">
+            <div class="w-100pc md-w-50pc">
+                <div class="br-8 p-5 m-5 bg-indigo-lightest-10 pointer hover-scale-up-1 ease-300">
+                    <div class="inline-block bg-indigo indigo-lightest br-3 px-4 py-1 mb-10 fs-s4 uppercase">
+                        Acerca del negocio</div>
+                    <div class="indigo-lightest fw-600 fs-m1"> <span class="opacity-30"> Servicio las 24 horas del dia
+                            
+                            </span> </div>
+                    <a href="#" class="mt-10 button bg-black fs-s3 white no-underline">Leer</a>
+                </div>
+            </div>
+            <div class="w-100pc md-w-50pc">
+                <div class="br-8 p-5 m-5 bg-indigo-lightest-10  pointer hover-scale-up-1 ease-300">
+                    <div class="inline-block bg-indigo indigo-lightest br-3 px-4 py-1 mb-10 fs-s4 uppercase">
+                        Empleados</div>
+                    <div class="indigo-lightest fw-600 fs-m1">trabajadores con conociminetos sobre este tema<span class="opacity-30">, contratamos gente que tenga conocimientos en este tipo de negocio</span>
+                            
+                            </span> </div>
+                    <a href="#" class="mt-10 button bg-black fs-s3 white no-underline">leer</a>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- pricing -->
+    <section id="pricing">
+        <div class="p-10 flex flex-wrap">
+            <div class="w-100pc md-w-50pc">
+                <div class="p-5">
+                    <h4 class="white fw-800 fs-l3 mb-5">Acerca de los precios</h4>
+                    <div class="indigo-lightest fw-600 fs-m1 opacity-50">Venta de algun articulo o interes en trabajar con nosotros
+                        </div>
+                    <h4 class="white fw-600 fs-m2 mt-10">Las empresas confian con nosotros.</h4>
+                    <div class="flex indigo-lightest opacity-50">
+                        <div class="w-25pc">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 177.78 100" fill="currentColor">
+                                <path
+                                    d="M63.87,44.07h3V56.2h-3Zm4.19,7.55c0-3,1.84-4.79,4.68-4.79s4.68,1.79,4.68,4.79-1.8,4.8-4.68,4.8S68.06,54.67,68.06,51.62Zm6.35,0c0-1.65-.65-2.62-1.67-2.62s-1.66,1-1.66,2.62.63,2.6,1.66,2.6S74.41,53.3,74.41,51.63Zm4.14,5.17h2.88a1.55,1.55,0,0,0,1.62.9c1.14,0,1.74-.62,1.74-1.52V54.49h-.06A2.84,2.84,0,0,1,82,56.13c-2.19,0-3.64-1.67-3.64-4.54s1.38-4.68,3.68-4.68a2.87,2.87,0,0,1,2.76,1.76h0V47h3V56.1c0,2.19-1.93,3.55-4.78,3.55C80.37,59.65,78.72,58.46,78.55,56.8Zm6.25-5.18c0-1.46-.67-2.38-1.73-2.38s-1.71.91-1.71,2.38.64,2.3,1.71,2.3S84.8,53.1,84.8,51.62Zm4.13,0c0-3,1.84-4.79,4.68-4.79s4.69,1.79,4.69,4.79-1.8,4.8-4.69,4.8S88.93,54.67,88.93,51.62Zm6.35,0c0-1.65-.65-2.62-1.67-2.62S92,50,92,51.63s.63,2.6,1.65,2.6S95.28,53.3,95.28,51.63Zm4.16-6.79A1.53,1.53,0,1,1,101,46.31,1.46,1.46,0,0,1,99.44,44.84Zm0,2.2h3V56.2h-3Zm13.89,4.59c0,3-1.33,4.71-3.61,4.71a2.86,2.86,0,0,1-2.8-1.7h-.06v4.52h-3V47h3v1.64h.06a2.87,2.87,0,0,1,2.78-1.77C112,46.91,113.37,48.63,113.37,51.63Zm-3,0c0-1.46-.67-2.39-1.72-2.39s-1.72.94-1.73,2.39.68,2.38,1.73,2.38S110.33,53.08,110.33,51.63Zm8.15-4.8c2.49,0,4,1.18,4.07,3.07h-2.73c0-.65-.54-1.06-1.37-1.06s-1.2.32-1.2.79.33.62,1,.76l1.92.39c1.83.39,2.61,1.13,2.61,2.52,0,1.9-1.73,3.12-4.28,3.12s-4.22-1.22-4.35-3.09h2.89c.09.68.63,1.08,1.51,1.08s1.28-.29,1.28-.77-.28-.58-1-.73l-1.73-.37c-1.79-.37-2.73-1.32-2.73-2.72C114.39,48,116,46.83,118.48,46.83Zm14.31,9.37H129.9V54.47h-.06a2.61,2.61,0,0,1-2.66,1.91,3.19,3.19,0,0,1-3.36-3.45V47h3v5.24c0,1.09.56,1.67,1.49,1.67a1.53,1.53,0,0,0,1.52-1.73V47h3ZM134.24,47h2.9v1.77h.06a2.66,2.66,0,0,1,2.61-1.94,2.39,2.39,0,0,1,2.55,2h.06a2.82,2.82,0,0,1,2.82-2,2.91,2.91,0,0,1,3,3.12V56.2h-3V50.75c0-1-.45-1.46-1.29-1.46a1.31,1.31,0,0,0-1.31,1.48V56.2h-2.85V50.71c0-.92-.45-1.42-1.27-1.42a1.34,1.34,0,0,0-1.33,1.5V56.2h-3Z" />
+                                <path
+                                    d="M55.48,44.62a13.25,13.25,0,0,0-2-3.22A13.53,13.53,0,1,0,34.8,60.72,13.09,13.09,0,0,0,38,62.55a13.39,13.39,0,0,0,5.07,1A13.56,13.56,0,0,0,56.6,50,13.39,13.39,0,0,0,55.48,44.62ZM43.06,39.19a10.71,10.71,0,0,1,4.52,1h0a4.39,4.39,0,0,1-1.08.31,5.73,5.73,0,0,0-4.85,4.85A3,3,0,0,1,38.94,48a5.73,5.73,0,0,0-4.85,4.85,2.91,2.91,0,0,1-.79,1.74h0a10.8,10.8,0,0,1,9.77-15.42ZM34.79,57c.12-.11.24-.21.36-.33a5.48,5.48,0,0,0,1.62-3.23,2.92,2.92,0,0,1,.87-1.82,2.83,2.83,0,0,1,1.81-.86,5.73,5.73,0,0,0,4.85-4.85A2.92,2.92,0,0,1,45.17,44,2.87,2.87,0,0,1,47,43.17a5.48,5.48,0,0,0,3-1.43,10.51,10.51,0,0,1,2.36,2.78.86.86,0,0,1-.13.14,2.87,2.87,0,0,1-1.81.88,5.71,5.71,0,0,0-4.85,4.85,3,3,0,0,1-2.69,2.68A5.76,5.76,0,0,0,38,57.92a3.14,3.14,0,0,1-.49,1.37A10.89,10.89,0,0,1,34.79,57Zm8.27,3.86a10.84,10.84,0,0,1-3-.42,5.78,5.78,0,0,0,.64-2,3,3,0,0,1,2.68-2.68,5.73,5.73,0,0,0,4.86-4.85,3,3,0,0,1,2.68-2.68,5.71,5.71,0,0,0,2.56-1A10.82,10.82,0,0,1,43.06,60.81Z" />
+                                </svg>
+                        </div>
+                        <div class="w-25pc">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 177.78 100" fill="currentColor">
+                                <path
+                                    d="M46.23,41.39h2V55.31h6v2h-8Zm14.23,0a6,6,0,1,1-6,6A6,6,0,0,1,60.46,41.39Zm0,10a4,4,0,1,0-4-4A4,4,0,0,0,60.46,51.37Zm-4,3.94h8v2h-8Zm25.6,2h-2V55.9a7.69,7.69,0,0,1-4.4,1.39,8,8,0,1,1,6-13.23l-1.47,1.31a6,6,0,1,0-4.46,10,5.77,5.77,0,0,0,4.38-2H74.71v-2l7.37,0Zm7.36-15.9a6,6,0,1,1-6,6A6,6,0,0,1,89.44,41.39Zm0,10a4,4,0,1,0-4-4A4,4,0,0,0,89.44,51.37Zm-4,3.94h8v2h-8ZM97.55,41.39h2v15.9h-2Zm4.77,0,2,0a1.47,1.47,0,0,1,.31,0,6,6,0,1,1,0,11.93h-.31v4h-2Zm2,2v7.91h.31a4,4,0,1,0,0-7.93A1.47,1.47,0,0,0,104.31,43.44Zm14.41-.85-1.48,1.17a1.94,1.94,0,0,0-3.33,1.13V45c0,.88.61,1.47,1.8,1.55,4.58.28,6.68,2.43,6.68,5.27V52a5.9,5.9,0,0,1-10.17,3.42l1.53-1.18a3.6,3.6,0,0,0,2.8,1.14A3.74,3.74,0,0,0,120.48,52v-.14c0-2.67-2.62-3.16-4.89-3.38-2.1-.2-3.61-1.51-3.61-3.4V45a3.85,3.85,0,0,1,3.93-3.56A3.74,3.74,0,0,1,118.72,42.59Zm11.5,12.72c2.49,0,4.46-2.69,4.46-6v-8h2l0,8c0,4.4-2.88,7.95-6.42,7.95s-6.42-3.55-6.42-7.95v-8h2v8C125.77,52.62,127.74,55.31,130.22,55.31Zm21.81,2h-2V47.36l-4.61,6-4.61-6v9.93h-2V41.39l6.6,8.69,6.6-8.69Z" />
+                                <path
+                                    d="M36.63,39a5.44,5.44,0,0,0-10.88,0V55.45l4.48,3.21v7.82h1.92V58.66l4.48-3.21Zm-1.92,9.2-2.56,2.56v-2.4l2.56-2.56Zm-7-2.4,2.56,2.56v2.4l-2.56-2.56Zm7-2.72-3.52,3.52L27.67,43v-2.4l3.52,3.52,3.52-3.52Zm-3.52-7.6a3.54,3.54,0,0,1,3.4,2.61l-3.4,3.39-3.4-3.39A3.54,3.54,0,0,1,31.19,35.44Zm-3.52,19V50.88l2.56,2.56V56.3Zm4.48,1.83V53.44l2.56-2.56v3.59Z" />
+                                </svg>
+                        </div>
+                        <div class="w-25pc">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 177.78 100" fill="currentColor">
+                                <path
+                                    d="M67.88,57.39a2.65,2.65,0,0,1-1.67-.48,1.56,1.56,0,0,1-.63-1.31V46.33a.26.26,0,0,1,.29-.29h1.68c.19,0,.28.1.28.29v8.55c0,.38.17.57.52.57a1.44,1.44,0,0,0,.44-.05c.2,0,.31.06.32.24l.15,1.25a.26.26,0,0,1-.24.31A3.77,3.77,0,0,1,67.88,57.39Z" />
+                                <path
+                                    d="M77.33,56.32a4.71,4.71,0,0,1-6,0,4,4,0,0,1,0-5.63,4.73,4.73,0,0,1,6,0,4.06,4.06,0,0,1,0,5.62ZM72.91,55a2.13,2.13,0,0,0,2.86,0,2.24,2.24,0,0,0,0-2.94,2.13,2.13,0,0,0-2.86,0,2.24,2.24,0,0,0,0,2.94Z" />
+                                <path
+                                    d="M87.71,49.87c.19,0,.28.1.28.29v7.17a3.26,3.26,0,0,1-1.11,2.57,4.2,4.2,0,0,1-2.91,1,4.68,4.68,0,0,1-2.71-.75,3,3,0,0,1-1.31-2c0-.2,0-.29.27-.29H81.9a.37.37,0,0,1,.33.23,1.31,1.31,0,0,0,.61.71,2.34,2.34,0,0,0,1.12.26,1.77,1.77,0,0,0,1.29-.46,1.7,1.7,0,0,0,.47-1.25v-.63a3.35,3.35,0,0,1-2.08.65,3.88,3.88,0,0,1-2.84-1.09,4,4,0,0,1,0-5.56,3.91,3.91,0,0,1,2.84-1.08,3.36,3.36,0,0,1,2.13.69v-.16a.26.26,0,0,1,.28-.29Zm-3.88,5.72A1.76,1.76,0,0,0,85.2,55a2.45,2.45,0,0,0,0-3,1.75,1.75,0,0,0-1.36-.58,1.8,1.8,0,0,0-1.39.59,2.12,2.12,0,0,0-.54,1.5A2.16,2.16,0,0,0,82.44,55,1.81,1.81,0,0,0,83.83,55.59Z" />
+                                <path
+                                    d="M96.62,56.32a4.73,4.73,0,0,1-6,0,4.07,4.07,0,0,1,0-5.63,4.74,4.74,0,0,1,6,0,4.06,4.06,0,0,1,0,5.62ZM92.19,55a2,2,0,0,0,1.44.55A2,2,0,0,0,95.06,55a2.27,2.27,0,0,0,0-2.94,2,2,0,0,0-1.43-.55,2,2,0,0,0-1.44.55,2.27,2.27,0,0,0,0,2.94Z" />
+                                <path
+                                    d="M101.36,48.17a1.45,1.45,0,0,1-1.91,0,1.21,1.21,0,0,1,0-1.76,1.48,1.48,0,0,1,1.91,0,1.21,1.21,0,0,1,0,1.76Zm.21,9.22a2.69,2.69,0,0,1-1.67-.48,1.58,1.58,0,0,1-.62-1.31V50.16a.26.26,0,0,1,.29-.29h1.68c.19,0,.28.1.28.29v4.72q0,.57.51.57a1.55,1.55,0,0,0,.45-.05c.2,0,.31.06.32.24l.15,1.25a.26.26,0,0,1-.24.31A3.79,3.79,0,0,1,101.57,57.39Z" />
+                                <path
+                                    d="M109.14,49.63A3.92,3.92,0,0,1,112,50.71a4.1,4.1,0,0,1,0,5.59,3.89,3.89,0,0,1-2.86,1.09,3.44,3.44,0,0,1-2.09-.65v3.61c0,.19-.1.28-.29.28h-1.68a.24.24,0,0,1-.28-.28v-8.2a.52.52,0,0,0-.59-.59l-.33,0q-.33,0-.33-.24V50.14a.32.32,0,0,1,.23-.33,3,3,0,0,1,1.08-.18,1.85,1.85,0,0,1,1.81,1A3.37,3.37,0,0,1,109.14,49.63ZM107.58,55a1.91,1.91,0,0,0,2.76,0,2.16,2.16,0,0,0,.55-1.53,2.13,2.13,0,0,0-.55-1.53,1.91,1.91,0,0,0-2.76,0,2.21,2.21,0,0,0-.53,1.53A2.24,2.24,0,0,0,107.58,55Z" />
+                                <path
+                                    d="M117.82,57.39a4.82,4.82,0,0,1-2.57-.62A2.44,2.44,0,0,1,114.09,55c0-.2.07-.3.29-.3h1.47a.38.38,0,0,1,.33.22c.21.54.76.81,1.64.81a1.87,1.87,0,0,0,.89-.18.58.58,0,0,0,.34-.49c0-.26-.16-.44-.48-.56a5.41,5.41,0,0,0-1.17-.25A11.12,11.12,0,0,1,116,54a2.3,2.3,0,0,1-1.17-.67,2.14,2.14,0,0,1,.43-3.1,4.12,4.12,0,0,1,2.42-.64,4.42,4.42,0,0,1,2.36.59,2.23,2.23,0,0,1,1.1,1.57q0,.3-.27.3h-1.48a.31.31,0,0,1-.3-.18,1,1,0,0,0-.52-.53,1.76,1.76,0,0,0-.86-.2,1.74,1.74,0,0,0-.85.17.5.5,0,0,0-.32.46.64.64,0,0,0,.48.59,5.42,5.42,0,0,0,1.19.3,13.08,13.08,0,0,1,1.39.26,2.3,2.3,0,0,1,1.17.67,1.89,1.89,0,0,1,.49,1.37,2,2,0,0,1-.93,1.74A4.37,4.37,0,0,1,117.82,57.39Z" />
+                                <path
+                                    d="M131.83,56.89a.27.27,0,0,1-.23.31,3.86,3.86,0,0,1-1.13.19,2.22,2.22,0,0,1-2-.87,3.62,3.62,0,0,1-2.55.87,3.1,3.1,0,0,1-2.34-.91,3.28,3.28,0,0,1-.89-2.41V50.16c0-.19.09-.29.28-.29h1.68c.19,0,.28.1.28.29v3.61a1.77,1.77,0,0,0,.43,1.23,1.5,1.5,0,0,0,1.15.47,1.66,1.66,0,0,0,1.2-.44,1.6,1.6,0,0,0,.45-1.19V50.16c0-.19.09-.29.28-.29h1.7c.19,0,.28.1.28.29v4.71c0,.39.17.58.5.58a1.58,1.58,0,0,0,.46-.05.26.26,0,0,1,.33.24Z" />
+                                <path
+                                    d="M147.72,56.89a.25.25,0,0,1-.23.31,3.88,3.88,0,0,1-1.15.19,2.67,2.67,0,0,1-1.67-.48A1.56,1.56,0,0,1,144,55.6V53.25a1.77,1.77,0,0,0-.42-1.23,1.42,1.42,0,0,0-1.12-.47,1.25,1.25,0,0,0-1,.44,1.78,1.78,0,0,0-.38,1.18v3.69c0,.19-.09.29-.28.29h-1.69a.26.26,0,0,1-.29-.29V53.25a1.85,1.85,0,0,0-.39-1.23,1.3,1.3,0,0,0-1-.47,1.45,1.45,0,0,0-1.1.44,1.65,1.65,0,0,0-.41,1.18v3.69a.26.26,0,0,1-.29.29H134c-.19,0-.28-.1-.28-.29V52.15a.52.52,0,0,0-.59-.59l-.33,0q-.33,0-.33-.24V50.14a.32.32,0,0,1,.23-.33,3,3,0,0,1,1.08-.18,1.88,1.88,0,0,1,1.78.92,3.38,3.38,0,0,1,2.54-.92,2.87,2.87,0,0,1,2.37,1.06,3.3,3.3,0,0,1,2.62-1.06,3.16,3.16,0,0,1,2.37.91,3.26,3.26,0,0,1,.89,2.41v1.93c0,.38.17.57.49.57a1.5,1.5,0,0,0,.46-.05q.31,0,.33.24Z" />
+                                <path
+                                    d="M30.46,48.57a13.69,13.69,0,0,1,26.57,0h-1.2a9.69,9.69,0,0,0-5.67,1.73,2.86,2.86,0,0,1-.3.19h-.14a2.86,2.86,0,0,1-.3-.19,10.17,10.17,0,0,0-11.35,0,2.86,2.86,0,0,1-.3.19h-.14a2.86,2.86,0,0,1-.3-.19,9.69,9.69,0,0,0-5.67-1.73Zm23.21,6.27a3.37,3.37,0,0,1,2.16-.71h1.61V50.92H55.83A6.38,6.38,0,0,0,52,52.14a3.64,3.64,0,0,1-4.32,0,6.8,6.8,0,0,0-7.77,0,3.64,3.64,0,0,1-4.32,0,6.38,6.38,0,0,0-3.88-1.22H30.05v3.21h1.61a3.37,3.37,0,0,1,2.16.71,6.78,6.78,0,0,0,7.76,0,3.39,3.39,0,0,1,2.16-.71,3.35,3.35,0,0,1,2.16.71,6.8,6.8,0,0,0,7.77,0Zm0,5.74a3.37,3.37,0,0,1,2.16-.71h1.61V56.66H55.83A6.38,6.38,0,0,0,52,57.88a3.64,3.64,0,0,1-4.32,0,6.8,6.8,0,0,0-7.77,0,3.64,3.64,0,0,1-4.32,0,6.38,6.38,0,0,0-3.88-1.22H30.05v3.21h1.61a3.37,3.37,0,0,1,2.16.71,6.78,6.78,0,0,0,7.76,0,3.39,3.39,0,0,1,2.16-.71,3.35,3.35,0,0,1,2.16.71,6.8,6.8,0,0,0,7.77,0Z" />
+                                </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="w-100pc md-w-25pc">
+                <div class="m-3 p-5 br-8 bg-indigo-lightest-10 overflow-hidden">
+                    <div class="p-3">
+                        <h3 class="indigo">Gratis</h3>
+                        <div class="white flex items-center">$<span class="fs-l5 lh-1">0</span>/mo</div>
+                    </div>
+                    <div class="p-3 indigo-lightest fw-400 fs-s1 lh-5">
+                        <div>
+                            <i class="h-3 indigo" stroke-width="4" data-feather="check"></i>
+                            <span class="opacity-50">1 usuario</span>
+                        </div>
+                        <div>
+                            <i class="h-3 indigo" stroke-width="4" data-feather="check"></i>
+                            <span class="opacity-50">100 visitantes/mes</span></div>
+                        <div>
+                            <i class="h-3 indigo" stroke-width="4" data-feather="check"></i>
+                            <span class="opacity-50">1 sitio web</span></div>
+                        <div>
+                            <i class="h-3 indigo" stroke-width="4" data-feather="check"></i>
+                            <span class="opacity-50">Soporte 24x7</span></div>
+                        <div>
+                            <i class="h-3" stroke-width="4" data-feather="x"></i>
+                            <span class="opacity-50">integración de terceros</span></div>
+                    </div>
+                    <div class="p-3">
+                        <button class="button full bg-black white  hover-opacity-100 hover-scale-up-1 ease-300">inscribirse
+                            </button>
+                    </div>
+                </div>
+            </div>
+            <div class="w-100pc md-w-25pc">
+                <div class="m-3 p-5 br-8 bg-white overflow-hidden">
+                    <div class="p-3">
+                        <h3 class="indigo">Empleo</h3>
+                        <div class="black flex items-center">$<span class="fs-l5 lh-1">99</span>para</div>
+                    </div>
+                    <div class="p-3 black fw-400 fs-s1 lh-5">
+                        <div>
+                            <i class="h-3 indigo" stroke-width="4" data-feather="check"></i>
+                            <span class="opacity-50"> trabajo</span></div>
+                        <div>
+                            <i class="h-3 indigo" stroke-width="4" data-feather="check"></i>
+                            <span class="opacity-50">Venta de nuestros productos</span></div>
+                        <div>
+                            <i class="h-3 indigo" stroke-width="4" data-feather="check"></i>
+                            <span class="opacity-50">1 sitio web</span></div>
+                        <div>
+                            <i class="h-3 indigo" stroke-width="4" data-feather="check"></i>
+                            <span class="opacity-50">soporte 24x7</span></div>
+                        <div>
+                            <i class="h-3 indigo" stroke-width="4" data-feather="check"></i>
+                            <span class="opacity-50">integración de terceros</span></div>
+                    </div>
+                    <div class="p-3">
+                        <button class="button full bg-indigo white hover-opacity-100 hover-scale-up-1 ease-300">unise
+                            </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- testimonials -->
+    <section class="p-10 md-p-l5">
+        <div id="slider-2">
+            <div class="px-3">
+                <div class="p-8 br-8 bg-indigo-lightest-10 relative">
+                    <span class="fs-l5 lh-1 white opacity-10 absolute top-0 z--1">&#10077;</span>
+                    <p class="fw-600 fs-m1 indigo-lightest opacity-80 italic ls-wider">True Satanic Heavy Metal
+                         </p>
+                    <div class="flex items-center my-5">
+                        <div class="block br-round border bc-black bw-4 w-l3 h-l3"><img class="br-round"
+                                src="https://randomuser.me/api/portraits/men/46.jpg" alt=""></div>
+                        <div class="ml-4 fs-s1">
+                            <div class="indigo-lightest">Yexurio</div>
+                            <div class="indigo-lightest opacity-20">Admin</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="px-3">
+                <div class="p-8 br-8 bg-indigo-lightest-10 relative">
+                    <span class="fs-l5 lh-1 white opacity-10 absolute top-0 z--1">&#10077;</span>
+                    <p class="fw-600 fs-m1 indigo-lightest opacity-80 italic ls-wider"> Punks not dead
+                        </p>
+                    <div class="flex items-center my-5">
+                        <div class="block br-round border bc-black bw-4 w-l3 h-l3"><img class="br-round"
+                                src="https://randomuser.me/api/portraits/men/46.jpg" alt=""></div>
+                        <div class="ml-4 fs-s1">
+                            <div class="indigo-lightest">Punks not dead</div>
+                            <div class="indigo-lightest opacity-20">Punks not dead</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="px-3">
+                <div class="p-8 br-8 bg-indigo-lightest-10 relative">
+                    <span class="fs-l5 lh-1 white opacity-10 absolute top-0 z--1">&#10077;</span>
+                    <p class="fw-600 fs-m1 indigo-lightest opacity-80 italic ls-wider">¡ Y que viva el Rock and roll!
+                         </p>
+                    <div class="flex items-center my-5">
+                        <div class="block br-round border bc-black bw-4 w-l3 h-l3"><img class="br-round"
+                                src="https://randomuser.me/api/portraits/men/46.jpg" alt=""></div>
+                        <div class="ml-4 fs-s1">
+                            <div class="indigo-lightest">Casa Blancas</div>
+                            <div class="indigo-lightest opacity-20">Manager</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="px-3">
+                <div class="p-8 br-8 bg-indigo-lightest-10 relative">
+                    <span class="fs-l5 lh-1 white opacity-10 absolute top-0 z--1">&#10077;</span>
+                    <p class="fw-600 fs-m1 indigo-lightest opacity-80 italic ls-wider">todo chido, 
+                        Hell Yeah </p>
+                    <div class="flex items-center my-5">
+                        <div class="block br-round border bc-black bw-4 w-l3 h-l3"><img class="br-round"
+                                src="https://randomuser.me/api/portraits/men/46.jpg" alt=""></div>
+                        <div class="ml-4 fs-s1">
+                            <div class="indigo-lightest">Warrior</div>
+                            <div class="indigo-lightest opacity-20">Empleado</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- featured blog -->
+    <section class="p-10 md-p-l10">
+        <div class="md-w-75pc">
+            <h2 class="white fs-l3 fw-900 lh-1">¿porque hacemos esto?</h2>
+            <p class="indigo-lightest fw-600 fs-m1 opacity-50 my-5">Nos gusta apoyar a la ecena de cualquier estilo con venta de nuestros productos 
+                 </p>
+        </div>
+        <div class="relative w-100pc h-75vh bg-cover bg-b"
+            style="background-image: url(assets/images/nicholas-kwok-VBWWscZtszY-unsplash.jpg);">
+            <a href="#"
+                class="bg-white black px-5 py-3 absolute right-0 bottom-0 hover-bg-black hover-white ease-500 flex justify-center items-center after-arrow-right no-underline fs-m1"></a>
+        </div>
+
+    </section>
+
+    <!-- blog -->
+    <section class="p-0 md-p-5">
+        <div class="flex flex-wrap">
+            <div class="w-100pc md-w-33pc p-10">
+                <a href="#" class="block no-underline p-5 br-8 hover-bg-indigo-lightest-10 hover-scale-up-1 ease-300">
+                    <img class="w-100pc" src="https://imagenes.elpais.com/resizer/v2/OK26UYJX5ZBRTBMARECPS2OESA.jpeg?auth=1fabc52cb3809864833e6c076a0ee828e190b718b3fb5ff607951ef5f28e1996&width=1960&height=1470&smart=true" alt="">
+                    <p class="fw-600 white fs-m3 mt-3">
+                        Organizacion de eventos
+                    </p>
+                    <div class="indigo fs-s3 italic after-arrow-right my-4"></div>
+                </a>
+            </div>
+            <div class="w-100pc md-w-33pc p-10">
+                <a href="#" class="block no-underline p-5 br-8 hover-bg-indigo-lightest-10 hover-scale-up-1 ease-300">
+                    <img class="w-100pc" src="https://a.storyblok.com/f/112937/568x464/2f65ca7da4/spooky_english_idioms_halloween_hero.jpg/m/620x0/filters:quality(70)/" alt="">
+                    <p class="fw-600 white fs-m3 mt-3">
+                        descanso de dias festivos
+                    </p>
+                    <div class="indigo fs-s3 italic after-arrow-right my-4"></div>
+                </a>
+            </div>
+            <div class="w-100pc md-w-33pc p-10">
+                <a href="#" class="block no-underline p-5 br-8 hover-bg-indigo-lightest-10 hover-scale-up-1 ease-300">
+                    <img class="w-100pc" src="data:image/jpeg;base64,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" alt="">
+                    <p class="fw-600 white fs-m3 mt-3">
+                        Venta de algunos discos y vinilos
+                    </p>
+                    <div class="indigo fs-s3 italic after-arrow-right my-4"></div>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- subscribe -->
+    <section class="p-10 md-p-l5">
+        <div class="br-8 bg-indigo-lightest-10 p-5 md-p-l5 flex flex-wrap md-justify-between md-items-center">
+            <div class="w-100pc md-w-33pc">
+                <h2 class="white fs-m4 fw-800">Prueba hoy</h2>
+                <p class="fw-600 indigo-lightest opacity-40">Obtén el primer mes gratis para uso comercial. Gratis para siempre para productos de código abierto.</p>
+                    open source products.</p>
+            </div>
+            <div class="w-100pc md-w-50pc">
+                <div class="flex my-5">
+                    <input type="text"
+                        class="input-lg flex-grow-1 bw-0 fw-200 bg-indigo-lightest-10 white ph-indigo-lightest focus-white opacity-80 fs-s3 py-5 br-r-0"
+                        placeholder="Email">
+                    <button class="button-lg bg-indigo indigo-lightest fw-300 fs-s3 br-l-0">Empezar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="p-5 md-p-l5 bg-indigo-lightest-10">
+        <div class="flex flex-wrap">
+            <div class="md-w-25pc mb-10">
+                <img src="assets/images/logo.png" class="w-l5" alt="">
+                <div class="white opacity-70 fs-s2 mt-4 md-pr-10">
+                    <p>El placer y la elección se han descontrolado. Parecen verse obstaculizados por algo sabio al elegir. Las necesidades son grandes, pero ¿cuáles son las menos importantes?
+
+
+El placer y la elección se han descontrolado. Parecen verse obstaculizados por algo sabio al elegir. Las necesidades son grandes, pero ¿cuáles son las menos importantes?
+                        </p>
+                    <br>
+                    <p>
+                        </p>
+                </div>
+            </div>
+            <div class="w-100pc md-w-50pc">
+                <div class="flex justify-around">
+                    <div class="w-33pc md-px-10 mb-10">
+                        <h5 class="white">Compañia</h5>
+                        <ul class="list-none mt-5 fs-s2">
+                            <li class="my-3"><a href="#" class="white opacity-70 no-underline hover-underline">acerca de
+                                    nosotros</a></li>
+                            <li class="my-3"><a href="#" class="white opacity-70 no-underline hover-underline">trabajadores</a>
+                            </li>
+                            <li class="my-3"><a href="#"
+                                    class="white opacity-70 no-underline hover-underline">Contacto</a></li>
+                            <li class="my-3"><a href="#" class="white opacity-70 no-underline hover-underline">Media</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="w-33pc md-px-10 mb-10">
+                        <h5 class="white">Product</h5>
+                        <ul class="list-none mt-5 fs-s2">
+                            <li class="my-3"><a href="#" class="white opacity-70 no-underline hover-underline">Acerca de nosotros
+                                    </a></li>
+                            <li class="my-3"><a href="#" class="white opacity-70 no-underline hover-underline">trabajadores</a>
+                            </li>
+                            <li class="my-3"><a href="#"
+                                    class="white opacity-70 no-underline hover-underline">Contacto</a></li>
+                            <li class="my-3"><a href="#" class="white opacity-70 no-underline hover-underline">Media</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="w-33pc md-px-10 mb-10">
+                        <h5 class="white">Suporte</h5>
+                        <ul class="list-none mt-5 fs-s2">
+                            <li class="my-3"><a href="#" class="white opacity-70 no-underline hover-underline">Acerca de nosotros
+                                    </a></li>
+                            <li class="my-3"><a href="#" class="white opacity-70 no-underline hover-underline">trabajadores</a>
+                            </li>
+                            <li class="my-3"><a href="#"
+                                    class="white opacity-70 no-underline hover-underline">Contacto</a></li>
+                            <li class="my-3"><a href="#" class="white opacity-70 no-underline hover-underline">Media</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="w-100pc md-w-25pc">
+                <div class="flex w-75pc md-w-100pc mx-auto">
+                    <input type="text"
+                        class="input flex-grow-1 bw-0 fw-200 bg-indigo-lightest-10 white ph-indigo-lightest focus-white opacity-80 fs-s3 py-5 br-r-0"
+                        placeholder="Email Address">
+                    <button class="button bg-indigo indigo-lightest fw-300 fs-s3 br-l-0">Start</button>
+                </div>
+                <div class="flex justify-around my-8">
+                    <a href="#" class="relative p-5 bg-indigo br-round white hover-scale-up-1 ease-400"><i
+                            data-feather="twitter" class="absolute-center h-4"></i></a>
+                    <a href="#" class="relative p-5 bg-indigo br-round white hover-scale-up-1 ease-400"><i
+                            data-feather="facebook" class="absolute-center h-4"></i></a>
+                    <a href="#" class="relative p-5 bg-indigo br-round white hover-scale-up-1 ease-400"><i
+                            data-feather="instagram" class="absolute-center h-4"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <a class="fixed top-50pc right-0 p-3 bg-indigo white hover-scale-up-1 ease-300 no-underline" href="https://gum.co/tifJM" target="_blank" >
+        <i class="w-4" data-feather="download"></i>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/cferdinandi/smooth-scroll@15.0.0/dist/smooth-scroll.polyfills.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
